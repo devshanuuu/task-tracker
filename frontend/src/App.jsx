@@ -1,21 +1,44 @@
-import {BrowserRouter, Routes, Route} from 'react-router-dom'
-import ProtectedRoute from './components/ProtectedRoute'
-import Home from './components/Home'
-import Login from './components/Login'
-import Register from './components/Register'
-import Tasks from './components/Tasks'
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import ProtectedRoute from "./components/ProtectedRoute";
+import Home from "./components/Home";
+import Login from "./components/Login";
+import Register from "./components/Register";
+import Tasks from "./components/Tasks";
+import TaskDetails from "./components/TaskDetails";
 
 function App() {
   return (
     <BrowserRouter>
-       <Routes>
-          <Route path = "/login" element ={<Login />} />
-          <Route path = "/register" element ={<Register />} />
-          <Route path = "/" element ={<ProtectedRoute><Home /></ProtectedRoute>} />
-          <Route path = "/tasks" element = {<ProtectedRoute><Tasks /></ProtectedRoute>} />
-       </Routes>
+      <Routes>
+        <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<Register />} />
+        <Route
+          path="/"
+          element={
+            <ProtectedRoute>
+              <Home />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/tasks"
+          element={
+            <ProtectedRoute>
+              <Tasks />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/tasks/:id"
+          element={
+            <ProtectedRoute>
+              <TaskDetails />
+            </ProtectedRoute>
+          }
+        />
+      </Routes>
     </BrowserRouter>
-  )
+  );
 }
 
-export default App
+export default App;

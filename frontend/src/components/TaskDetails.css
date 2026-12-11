@@ -1,0 +1,56 @@
+.task-details {
+  max-width: 900px;
+}
+
+.task-details-header {
+  margin-bottom: 28px;
+}
+
+.task-details-header h1 {
+  margin: 0 0 8px;
+  color: #25352d;
+  font-size: 30px;
+}
+
+.task-details-header p {
+  margin: 0;
+  color: #747d76;
+  font-size: 15px;
+}
+
+.task-details-card {
+  background: #ffffff;
+  border: 1px solid #e5e9e5;
+  border-radius: 14px;
+  padding: 28px;
+}
+
+.task-details-card h2 {
+  margin: 0 0 12px;
+  color: #25352d;
+  font-size: 20px;
+}
+
+.task-details-description {
+  margin-bottom: 24px;
+  color: #747d76;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+.task-details-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e9e5;
+}
+
+.task-details-info p {
+  margin: 0;
+  padding: 10px 14px;
+  background: #f4f7f3;
+  border-radius: 8px;
+  color: #46574b;
+  font-size: 14px;
+}
