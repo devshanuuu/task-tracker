@@ -34,7 +34,14 @@ function Tasks() {
             <p>Stay organized and get things done.</p>
           </div>
 
-          <button className="add-task-button">+ Add Task</button>
+          <button
+            className="add-task-button"
+            onClick={() => {
+              navigate("/tasks/add");
+            }}
+          >
+            + Add Task
+          </button>
         </div>
 
         {loading ? (

@@ -5,6 +5,7 @@ import Login from "./components/Login";
 import Register from "./components/Register";
 import Tasks from "./components/Tasks";
 import TaskDetails from "./components/TaskDetails";
+import AddTask from "./components/AddTask";
 
 function App() {
   return (
@@ -33,6 +34,14 @@ function App() {
           element={
             <ProtectedRoute>
               <TaskDetails />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/tasks/add"
+          element={
+            <ProtectedRoute>
+              <AddTask />
             </ProtectedRoute>
           }
         />
